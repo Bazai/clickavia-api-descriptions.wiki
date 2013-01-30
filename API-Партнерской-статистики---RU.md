@@ -28,9 +28,11 @@ XML:
     <subagent>second</subagent>
     <state>canceled</state>
     <state_translated>Отменен</state_translated>
-    <created_at>20.11.2012&lt;br/&gt;18:11:59</created_at>
-    <date_to>01.12.2012&lt;br/&gt;UN 523</date_to>
-    <date_return>09.12.2012&lt;br/&gt;UN 524</date_return>
+    <created_at>2012-11-20 18:11:59</created_at>
+    <flight_code_to>UN 523</flight_code_to>
+    <date_to>2012-12-01</date_to>
+    <flight_code_return>UN 524</flight_code_return>
+    <date_return>2012-12-09</date_return>
     <passports_count>1</passports_count>
     <direction>DME/BKK/DME</direction>
   </order>
@@ -39,9 +41,11 @@ XML:
     <subagent>first</subagent>
     <state>ordered</state>
     <state_translated>Заказан</state_translated>
-    <created_at>15.11.2012&lt;br/&gt;12:03:33</created_at>
-    <date_to>28.11.2012&lt;br/&gt;UN 523</date_to>
-    <date_return></date_return>
+    <created_at>2012-11-15 12:03:33</created_at>
+    <flight_code_to>UN 523</flight_code_to>
+    <date_to>2012-11-28</date_to>
+    <flight_code_return nil="true"/>
+    <date_return nil="true"/>
     <passports_count>1</passports_count>
     <direction>DME/BKK</direction>
   </order>
@@ -51,9 +55,9 @@ XML:
 * /orders - корневой элемент содержащий информацию о заказах
 * //order - информация об одном определенном заказе
 * order/id - уникальный номер заказа
-* order/created_at - dd.mm.YYYY HH:MM время и дата создания заказа в таймзоне Europe/Moscow
-* order/date_to - dd.mm.YYYY дата вылета рейса туда
-* order/date_return - dd.mm.YYYY дата вылета рейса обратно (может отсутствовать, если заказ в одну сторону)
+* order/created_at - YYYY-mm-dd HH:MM время и дата создания заказа в таймзоне Europe/Moscow
+* order/date_to - YYYY-mm-dd дата вылета рейса туда
+* order/date_return - YYYY-mm-dd дата вылета рейса обратно (может отсутствовать, если заказ в одну сторону)
 * order/flight_code_to - код рейса туда
 * order/flight_code_return - код рейса обратно (может отсутствовать, если заказ в одну сторону)
 * order/direction - маршрут перелета
