@@ -20,11 +20,15 @@
 
 **JSON**:
 
-`curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&depart_date=10.03.2013&return_date=18.03.2013&seats_class=0&range=3&referer=partner_name&one_way=0&result_type=xml&get_charts=0&get_all_flights=1&adult=1&children=2&infant=3'`
+```
+curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&depart_date=10.03.2013&return_date=18.03.2013&seats_class=0&range=3&referer=partner_name&one_way=0&result_type=xml&get_charts=0&get_all_flights=1&adult=1&children=2&infant=3'
+```
 
 **XML**:
 
-`curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&depart_date=10.03.2013&return_date=18.03.2013&seats_class=0&range=3&referer=partner_name&one_way=0&get_charts=0&get_all_flights=1&adult=1&children=2&infant=3'`
+```
+curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&depart_date=10.03.2013&return_date=18.03.2013&seats_class=0&range=3&referer=partner_name&one_way=0&get_charts=0&get_all_flights=1&adult=1&children=2&infant=3'
+```
 
 Параметры запроса:
 
