@@ -9,11 +9,11 @@
 Пример запроса, для получения статистики по заказам:
 JSON: 
 
-`curl 'http://new.clickavia.ru/api/partners/secret_token/orders?date_from=2012-11-01&date_to=2012-11-30'`
+`curl 'http://www.clickavia.ru/api/partners/secret_token/orders?date_from=2012-11-01&date_to=2012-11-30'`
 
 XML:  
 
-`curl 'http://new.clickavia.ru/api/partners/secret_token/orders.xml?date_from=2012-11-01&date_to=2012-11-30'`
+`curl 'http://www.clickavia.ru/api/partners/secret_token/orders.xml?date_from=2012-11-01&date_to=2012-11-30'`
 
 Параметры запроса статистики:
 
