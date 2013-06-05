@@ -1,0 +1,111 @@
+**Пример запроса:**
+```python
+curl 'http://host/api/search?departure_airport_iata=MOW&arrival_airport_iata=LED&flight_class=0&from_date=2013-06-06&to_date=2013-10-31&password=pa
+```
+**Параметры запроса:**
+        
+*   departure_airport_iata - _IATA код пункта отправления_
+*   arrival_airport_iata -   _IATA пункта назначения_
+*   from_date -              _Дата С: YYYY-MM-DD_
+*   to_date -                _Дата По: YYYY-MM-DD_
+*   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес, 2 - все_
+*   password -               _Пароль клиента делающего запрос_
+
+Пример:
+_если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожидается получить все рейсы с датой вылета между 01.01 и 01.03_
+
+
+**Пример ответа в JSON формате:**
+```javascript
+[{
+  flight_class: 0,
+  seats: {
+    status: 0, 
+    count: 25
+  },
+  departure_airport_iata: "LED2",
+  arrival_airport_iata: "AYT",
+  code: "UN 9439",
+  departure_date: "2013-06-05",
+  departure_time: "15:20",
+  arrival_date: "2013-06-05",
+  arrival_time: "18:00",
+  price: 450.00,
+  currency: "USD"
+}, {
+  flight_class: 0,
+  seats: {
+    status: 1, 
+    count: 3
+  },
+  departure_airport_iata: "LED2",
+  arrival_airport_iata: "AYT",
+  code: "UN 9429",
+  departure_date: "2013-06-06",
+  departure_time: "15:00",
+  arrival_date: "2013-06-06",
+  arrival_time: "17:40",
+  price: 450.00,
+  currency: "USD"
+}]
+```
+
+**Пример ответа в XML формате:**
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<flights type="array">
+  <flight>
+    <flight-class type="integer">0</flight-class>
+    <seats>
+      <status type="integer">0</status>
+      <count type="integer">25</count>
+    </seats>
+    <departure-airport-iata>LED2</departure-airport-iata>
+    <arrival-airport-iata>AYT</arrival-airport-iata>
+    <code>UN 9439</code>
+    <departure-date>2013-06-05</departure-date>
+    <departure-time>15:20</departure-time>
+    <arrival-date>2013-06-05</arrival-date>
+    <arrival-time>18:00</arrival-time>
+    <price type="float">450.0</price>
+    <currency>USD</currency>
+  </flight>
+  <flight>
+    <flight-class type="integer">0</flight-class>
+    <seats>
+      <status type="integer">1</status>
+      <count type="integer">3</count>
+    </seats>
+    <departure-airport-iata>LED2</departure-airport-iata>
+    <arrival-airport-iata>AYT</arrival-airport-iata>
+    <code>UN 9429</code>
+    <departure-date>2013-06-06</departure-date>
+    <departure-time>15:00</departure-time>
+    <arrival-date>2013-06-06</arrival-date>
+    <arrival-time>17:40</arrival-time>
+    <price type="float">450.0</price>
+    <currency>USD</currency>
+  </flight>
+</flights>
+```
+
+  - Сервер должен вернуть результаты поиска менее чем за 30 секунд.
+  - Ответы с любым статусом кроме HTTP 200 считаются ошибками. Тело ответа должно содержать описание ошибки
+  - Все ответы со статусом HTTP 200 считаются успешными ответами
+
+**Содержание ответа:**
+  - Рейсы долны быть в массиве, если по заданным параметрам не найдено рейсов, то массив должен быть пуст.
+
+
+*   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес_
+*   seats//status -          _Статус мест: 0 - есть, 1 - мало, 2 - под запрос, 3 - мест нет_
+*   seats//count -           _Количество мест_
+*   departure_airport_iata - _IATA код пункта отправления_
+*   arrival_airport_iata -   _IATA пункта назначения_
+*   code -                   _Номер рейса: [S7 876, U6 3512]_
+*   departure_date -         _Дата вылета: YYYY-MM-DD_
+*   departure_time -         _Время вылета: HH-MM_
+*   arrival_date -           _Дата прилета: YYYY-MM-DD_ 
+*   arrival_time -           _Время прилета: HH-MM_
+*   price -                  _Цена: xxx.00_
+*   currency -               _Валюта: [USD, EUR]_
