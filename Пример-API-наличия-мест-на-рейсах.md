@@ -5,7 +5,7 @@ curl 'http://host/api/search?departure_airport_iata=MOW&arrival_airport_iata=LED
 **Параметры запроса:**
         
 *   departure_airport_iata - _IATA код пункта отправления_
-*   arrival_airport_iata -   _IATA пункта назначения_
+*   arrival_airport_iata -   _IATA код пункта назначения_
 *   from_date -              _Дата С: YYYY-MM-DD_
 *   to_date -                _Дата По: YYYY-MM-DD_
 *   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес, 2 - все_
