@@ -30,6 +30,18 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
   departure_time: "15:20",
   arrival_date: "2013-06-05",
   arrival_time: "18:00",
+  prices: {
+    ow: 300,
+    rt: [
+      {nights: 2, price: 450},
+      {nights: 5, price: 500, code: "UN 9440"},
+      {nights: 5, price: 510, code: "UN 9442"},
+      {nights: 7, price: 500, code: "UN 9440"},
+      {nights: 7, price: 510},
+      {price: 600, code: "UN 9440"},
+      {price: 650}
+    ]
+  },
   price: 450.00,
   currency: "USD"
 }, {
@@ -83,7 +95,40 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
     <departure-time>15:00</departure-time>
     <arrival-date>2013-06-06</arrival-date>
     <arrival-time>17:40</arrival-time>
-    <price type="float">450.0</price>
+    <prices>
+      <ow type="float">450.0</ow>
+      <rt>
+        <trip>
+          <days type="integer">2</days>
+          <price type="float">450.0</price>
+        </trip>
+        <trip>
+          <days type="integer">5</days>
+          <price type="float">500.0</price>
+          <code>UN 9440</code>
+        </trip>
+        <trip>
+          <days type="integer">5</days>
+          <price type="float">510.0</price>
+          <code>UN 9442</code>
+        </trip>
+        <trip>
+          <days type="integer">7</days>
+          <price type="float">500.0</price>
+          <code>UN 9440</code>
+        </trip>
+        <trip>
+          <days type="integer">7</days>
+          <price type="float">510.0</price>
+        </trip>
+        <trip>
+          <price type="float">600.0</price>
+          <code>UN 9440</code>
+        </trip>
+        <trip>
+          <price type="float">600.0</price>
+        </trip>
+      </rt>
     <currency>USD</currency>
   </flight>
 </flights>
