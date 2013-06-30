@@ -99,26 +99,26 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
       <ow type="float">450.0</ow>
       <rt>
         <trip>
-          <days type="integer">2</days>
+          <nights type="integer">2</nights>
           <price type="float">450.0</price>
         </trip>
         <trip>
-          <days type="integer">5</days>
+          <nights type="integer">5</nights>
           <price type="float">500.0</price>
           <code>UN 9440</code>
         </trip>
         <trip>
-          <days type="integer">5</days>
+          <nights type="integer">5</nights>
           <price type="float">510.0</price>
           <code>UN 9442</code>
         </trip>
         <trip>
-          <days type="integer">7</days>
+          <nights type="integer">7</nights>
           <price type="float">500.0</price>
           <code>UN 9440</code>
         </trip>
         <trip>
-          <days type="integer">7</days>
+          <nights type="integer">7</nights>
           <price type="float">510.0</price>
         </trip>
         <trip>
