@@ -57,7 +57,9 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
   departure_time: "15:00",
   arrival_date: "2013-06-06",
   arrival_time: "17:40",
-  price: 450.00,
+  prices: {
+    rt: 450.00
+  },
   currency: "USD"
 }]
 ```
@@ -79,24 +81,8 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
     <departure-time>15:20</departure-time>
     <arrival-date>2013-06-05</arrival-date>
     <arrival-time>18:00</arrival-time>
-    <price type="float">450.0</price>
-    <currency>USD</currency>
-  </flight>
-  <flight>
-    <flight-class type="integer">0</flight-class>
-    <seats>
-      <status type="integer">1</status>
-      <count type="integer">3</count>
-    </seats>
-    <departure-airport-iata>LED2</departure-airport-iata>
-    <arrival-airport-iata>AYT</arrival-airport-iata>
-    <code>UN 9429</code>
-    <departure-date>2013-06-06</departure-date>
-    <departure-time>15:00</departure-time>
-    <arrival-date>2013-06-06</arrival-date>
-    <arrival-time>17:40</arrival-time>
     <prices>
-      <ow type="float">450.0</ow>
+      <ow type="float">300.0</ow>
       <rt>
         <trip>
           <nights type="integer">2</nights>
@@ -129,6 +115,25 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
           <price type="float">600.0</price>
         </trip>
       </rt>
+    </prices>
+    <currency>USD</currency>
+  </flight>
+  <flight>
+    <flight-class type="integer">0</flight-class>
+    <seats>
+      <status type="integer">1</status>
+      <count type="integer">3</count>
+    </seats>
+    <departure-airport-iata>LED2</departure-airport-iata>
+    <arrival-airport-iata>AYT</arrival-airport-iata>
+    <code>UN 9429</code>
+    <departure-date>2013-06-06</departure-date>
+    <departure-time>15:00</departure-time>
+    <arrival-date>2013-06-06</arrival-date>
+    <arrival-time>17:40</arrival-time>
+    <prices>
+      <rt type="float">450.0</rt>
+    </prices>
     <currency>USD</currency>
   </flight>
 </flights>
