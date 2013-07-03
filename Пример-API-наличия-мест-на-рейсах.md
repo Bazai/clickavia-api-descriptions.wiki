@@ -1,11 +1,11 @@
 **Пример запроса:**
 ```python
-curl 'http://host/api/search?departure_airport_iata=MOW&arrival_airport_iata=LED&flight_class=0&from_date=2013-06-06&to_date=2013-10-31&password=pa
+curl 'http://host/api/search?departure_city_iata=MOW&arrival_city_iata=LED&flight_class=0&from_date=2013-06-06&to_date=2013-10-31&password=pa
 ```
 **Параметры запроса:**
         
-*   departure_airport_iata - _IATA код пункта отправления (3 или 4 символа, если указано 4 символа, то последний считается обозначением терминала, например, SVOF - Шереметьево, терминал F)_
-*   arrival_airport_iata -   _IATA код пункта назначения (3 или 4 символа, если указано 4 символа, то последний считается обозначением терминала, например, SVOF - Шереметьево, терминал F)_
+*   departure_city_iata -    _IATA код пункта отправления(IATA города: [MOW, AYT])_
+*   arrival_city_iata -      _IATA код пункта назначения(IATA города: [MOW, AYT])_
 *   from_date -              _Дата С: YYYY-MM-DD_
 *   to_date -                _Дата По: YYYY-MM-DD_
 *   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес, 2 - все_
@@ -150,8 +150,8 @@ _если from_date = 2014-01-01 и to_date 2014-03-01 - в ответе ожи�
 *   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес_
 *   seats//status -          _Статус мест: 0 - есть, 1 - мало, 2 - под запрос, 3 - мест нет_
 *   seats//count -           _Количество мест_
-*   departure_airport_iata - _IATA код пункта отправления_
-*   arrival_airport_iata -   _IATA пункта назначения_
+*   departure_airport_iata - _IATA код пункта отправления (3 или 4 символа, если указано 4 символа, то последний считается обозначением терминала, например, SVOF - Шереметьево, терминал F)_
+*   arrival_airport_iata -   _IATA код пункта назначения (3 или 4 символа, если указано 4 символа, то последний считается обозначением терминала, например, SVOF - Шереметьево, терминал F)_
 *   code -                   _Номер рейса: [S7 876, U6 3512]_
 *   departure_date -         _Дата вылета: YYYY-MM-DD_
 *   departure_time -         _Время вылета: HH-MM_
