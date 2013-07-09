@@ -8,7 +8,7 @@ curl 'http://host/api/search?departure_city_iata=MOW&arrival_city_iata=LED&fligh
 *   arrival_city_iata -      _IATA код пункта назначения(IATA города: [MOW, AYT])_
 *   from_date -              _Дата С: YYYY-MM-DD_
 *   to_date -                _Дата По: YYYY-MM-DD_
-*   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес, 2 - все_
+*   flight_class -           _Класс мест: 0 - эконом, 1 - бизнес_
 *   password -               _Пароль клиента делающего запрос_
 
 Пример:
