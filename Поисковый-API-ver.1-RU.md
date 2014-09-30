@@ -113,6 +113,7 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <format_date>вт 17.03.13</format_date>
         <depart_airport>HKT</depart_airport>
         <arrive_airport>SVOF</arrive_airport>
+        <segments></segments>
       </flight_return>
       <count_adult>1</count_adult>
       <count_children>0</count_children>
@@ -132,6 +133,7 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <format_date>вт 06.03.13</format_date>
         <depart_airport>SVOF</depart_airport>
         <arrive_airport>HKT</arrive_airport>
+        <segments></segments>
       </flight_to>
       <flight_return>
         <code>UN 628</code>
@@ -143,6 +145,7 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <format_date>вт 14.03.13</format_date>
         <depart_airport>HKT</depart_airport>
         <arrive_airport>SVOF</arrive_airport>
+        <segments></segments>
       </flight_return>
       <count_adult>1</count_adult>
       <count_children>0</count_children>
