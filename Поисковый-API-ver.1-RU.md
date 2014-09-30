@@ -52,7 +52,7 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
 ### Ответ на поисковый запрос
 Пример ответа:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <result>
   <type_search>return_trip</type_search>
@@ -69,24 +69,50 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
   <flights>
     <trip>
       <flight_to>
+        <code>UN 627</code>
         <date>2013-03-09</date>
-        <arrive_date>2013-03-10</arrive_date>
         <depart_time>19:45</depart_time>
+        <arrive_date>2013-03-10</arrive_date>
         <arrive_time>07:55</arrive_time>
+        <seats>мало</seats>
+        <format_date>вт 09.03.13</format_date>
         <depart_airport>SVOF</depart_airport>
         <arrive_airport>HKT</arrive_airport>
-        <code>UN 627</code>
-        <seats>мало</seats>
+        <segments>
+            <segment>
+                <code>UT 809-1</code>
+                <date>2014-09-30</date>
+                <depart_time>13:50</depart_time>
+                <arrive_date>2014-09-30</arrive_date>
+                <arrive_time>14:20</arrive_time>
+                <seats>есть</seats>
+                <format_date>вт 30.09.14</format_date>
+                <depart_airport>ALC</depart_airport>
+                <arrive_airport>ROV</arrive_airport>
+            </segment>
+            <segment>
+                <code>UN 809-2</code>
+                <date>2014-09-30</date>
+                <depart_time>14:20</depart_time>
+                <arrive_date>2014-09-30</arrive_date>
+                <arrive_time>15:10</arrive_time>
+                <seats>есть</seats>
+                <format_date>вт 30.09.14</format_date>
+                <depart_airport>ROV</depart_airport>
+                <arrive_airport>AYT</arrive_airport>
+            </segment>
+        </segments>
       </flight_to>
       <flight_return>
+        <code>UN 628</code>
         <date>2013-03-17</date>
-        <arrive_date>2013-03-17</arrive_date>
         <depart_time>09:35</depart_time>
+        <arrive_date>2013-03-17</arrive_date>
         <arrive_time>16:25</arrive_time>
+        <seats>мало</seats>
+        <format_date>вт 17.03.13</format_date>
         <depart_airport>HKT</depart_airport>
         <arrive_airport>SVOF</arrive_airport>
-        <code>UN 628</code>
-        <seats>мало</seats>
       </flight_return>
       <count_adult>1</count_adult>
       <count_children>0</count_children>
