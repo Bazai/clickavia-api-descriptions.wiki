@@ -183,6 +183,7 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
 * flight_to/arrive_airport - IATA код аэропорта прилета (совмещенный с указанием терминала, например "AYT2")
 * flight_to/code - номер рейса, чаще всего в формате ICAO
 * flight_to/seats - строка наличия мест, иногда с указанием количества оставшихся. Например "мало (2)"
+* flight_to/segments - информация о пересадках, если данный массив пустой - пересадок нету
 
 * trip/count_adult - результат выдан для такого количества взрослых
 * trip/count_children - результат выдан для такого количества детей
