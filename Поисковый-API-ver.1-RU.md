@@ -93,7 +93,7 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
             <segment>
                 <code>UN 628</code>
                 <date>2013-03-09</date>
-                <depart_time>14:20</depart_time>
+                <depart_time>14:40</depart_time>
                 <arrive_date>2013-03-09</arrive_date>
                 <arrive_time>15:10</arrive_time>
                 <seats>есть</seats>
