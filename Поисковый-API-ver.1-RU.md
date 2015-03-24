@@ -75,33 +75,8 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <arrive_date>2013-03-09</arrive_date>
         <arrive_time>15:10</arrive_time>
         <seats>мало</seats>
-        <format_date>вт 09.03.13</format_date>
         <depart_airport>VKO</depart_airport>
         <arrive_airport>ALC</arrive_airport>
-        <segments>
-            <segment>
-                <code>UN 627</code>
-                <date>2013-03-09</date>
-                <depart_time>13:50</depart_time>
-                <arrive_date>2013-03-09</arrive_date>
-                <arrive_time>14:20</arrive_time>
-                <seats>есть</seats>
-                <format_date>вт 09.03.13</format_date>
-                <depart_airport>VKO</depart_airport>
-                <arrive_airport>ROV</arrive_airport>
-            </segment>
-            <segment>
-                <code>UN 628</code>
-                <date>2013-03-09</date>
-                <depart_time>14:40</depart_time>
-                <arrive_date>2013-03-09</arrive_date>
-                <arrive_time>15:10</arrive_time>
-                <seats>есть</seats>
-                <format_date>вт 09.03.13</format_date>
-                <depart_airport>ROV</depart_airport>
-                <arrive_airport>ALC</arrive_airport>
-            </segment>
-        </segments>
       </flight_to>
       <flight_return>
         <code>UN 629</code>
@@ -110,22 +85,8 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <arrive_date>2013-03-17</arrive_date>
         <arrive_time>16:25</arrive_time>
         <seats>мало</seats>
-        <format_date>вт 17.03.13</format_date>
         <depart_airport>HKT</depart_airport>
         <arrive_airport>SVOF</arrive_airport>
-        <segments>
-            <segment>
-                <code>UN 629</code>
-                <date>2013-03-17</date>
-                <depart_time>09:35</depart_time>
-                <arrive_date>2013-03-17</arrive_date>
-                <arrive_time>16:25</arrive_time>
-                <seats>мало</seats>
-                <format_date>вт 17.03.13</format_date>
-                <depart_airport>HKT</depart_airport>
-                <arrive_airport>SVOF</arrive_airport>
-            </segment>
-        </segments>
       </flight_return>
       <count_adult>1</count_adult>
       <count_children>0</count_children>
@@ -142,10 +103,8 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <arrive_date>2013-03-07</arrive_date>
         <arrive_time>07:35</arrive_time>
         <seats>есть</seats>
-        <format_date>вт 06.03.13</format_date>
         <depart_airport>SVOF</depart_airport>
         <arrive_airport>HKT</arrive_airport>
-        <segments>...</segments>
       </flight_to>
       <flight_return>
         <code>UN 628</code>
@@ -154,10 +113,8 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
         <arrive_date>2013-03-14</arrive_date>
         <arrive_time>15:55</arrive_time>
         <seats>есть</seats>
-        <format_date>вт 14.03.13</format_date>
         <depart_airport>HKT</depart_airport>
         <arrive_airport>SVOF</arrive_airport>
-        <segments>...</segments>
       </flight_return>
       <count_adult>1</count_adult>
       <count_children>0</count_children>
@@ -195,7 +152,6 @@ curl 'http://www.clickavia.ru/search/flights?depart_city=MOW&destin_city=AYT&dep
 * flight_to/arrive_airport - IATA код аэропорта прилета (совмещенный с указанием терминала, например "AYT2")
 * flight_to/code - номер рейса, чаще всего в формате ICAO
 * flight_to/seats - строка наличия мест, иногда с указанием количества оставшихся. Например "мало (2)"
-* flight_to/segments - информация о сегментах (перелетах и пересадках). Если больше 1 сегмента, то перелет с пересадкой. 1 сегмент - прямой рейс.
 
 * trip/count_adult - результат выдан для такого количества взрослых
 * trip/count_children - результат выдан для такого количества детей
